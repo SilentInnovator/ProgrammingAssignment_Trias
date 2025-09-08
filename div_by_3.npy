@@ -1,0 +1,96 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "2e98fc2e-6d60-4073-b112-d1acc69961fe",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import numpy as np"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "d1334606-c7d3-441e-9913-4b2eded9ec51",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "A = np.array ([(np.arange(1,11)), (np.arange(11,21)), (np.arange(21,31)), (np.arange(31,41)), (np.arange(41,51)),\n",
+    "               (np.arange(51,61)), (np.arange(61,71)), (np.arange(71,81)), (np.arange(81,91)), (np.arange(91,101))])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "0c1b59c9-446a-415b-b925-4d0c31f37cf0",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "x = np.square (A)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "21b8e2e3-1391-452a-b753-51004500a4aa",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "div = (x % 3 == 0)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "82cf23c3-7fd6-44c8-b115-6384bce29e02",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "v = x[div]"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "6624ff5b-b7db-40f3-b169-adf1536d70b4",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[   9   36   81  144  225  324  441  576  729  900 1089 1296 1521 1764\n",
+      " 2025 2304 2601 2916 3249 3600 3969 4356 4761 5184 5625 6084 6561 7056\n",
+      " 7569 8100 8649 9216 9801]\n"
+     ]
+    }
+   ],
+   "source": [
+    "print (v)"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
